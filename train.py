@@ -2,18 +2,15 @@ import pandas as pd
 import joblib
 from sklearn.linear_model import LinearRegression
 
-df = pd.read_csv(r"C:\Users\asus\OneDrive\Desktop\GCP\MLops\DATA.csv")
+df = pd.read_csv("DATA.csv")
 
-x = df [['hours']]
-y = df [['marks']]
+x = df[['hours']]
+y = df['marks']
 
 model = LinearRegression()
 
-model.fit(x,y)
+model.fit(x, y)
 
-joblib.dump(model,"model.pkl")
+joblib.dump(model, "model.pkl")
 
-print("Model trainded Successfully")
-
-
-
+print("Model trained successfully")
